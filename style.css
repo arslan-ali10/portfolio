@@ -1,0 +1,260 @@
+
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+    scroll-behavior:smooth;
+}
+
+body{
+    background:#0f172a;
+    color:#ffffff;
+}
+
+
+
+nav{
+    position:fixed;
+    top:0;
+    width:100%;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:18px 8%;
+    background:rgba(15,23,42,.9);
+    backdrop-filter:blur(12px);
+    z-index:1000;
+}
+
+.logo{
+    font-size:28px;
+    font-weight:700;
+    color:#38bdf8;
+    letter-spacing:1px;
+}
+
+nav ul{
+    display:flex;
+    list-style:none;
+}
+
+nav ul li{
+    margin-left:30px;
+}
+
+nav ul li a{
+    color:white;
+    text-decoration:none;
+    transition:.3s;
+}
+
+nav ul li a:hover{
+    color:#38bdf8;
+}
+
+/* Hero Section */
+
+.hero{
+    min-height:100vh;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:120px 8% 60px;
+    gap:60px;
+}
+
+.hero-text{
+    flex:1;
+}
+
+.hero-text h1{
+    font-size:60px;
+    margin-bottom:10px;
+}
+
+.hero-text h2{
+    font-size:34px;
+    color:#38bdf8;
+}
+
+.hero-text h3{
+    font-size:24px;
+    color:#cbd5e1;
+    margin:10px 0 25px;
+}
+
+.hero-text p{
+    color:#cbd5e1;
+    line-height:1.8;
+    max-width:600px;
+}
+
+/* Buttons */
+
+.buttons{
+    margin-top:35px;
+}
+
+.buttons a{
+    display:inline-block;
+    margin-right:15px;
+    margin-top:10px;
+    padding:13px 24px;
+    background:#38bdf8;
+    color:#08111f;
+    text-decoration:none;
+    border-radius:10px;
+    font-weight:600;
+    transition:.3s;
+}
+
+.buttons a:hover{
+    background:white;
+}
+
+/* Hero Image */
+
+.hero-image{
+    flex:1;
+    display:flex;
+    justify-content:center;
+}
+
+.hero-image img{
+    width:340px;
+    height:340px;
+    object-fit:cover;
+    border-radius:50%;
+    border:5px solid #38bdf8;
+    box-shadow:0 10px 35px rgba(56,189,248,.25);
+    transition:.3s;
+}
+
+.hero-image img:hover{
+    transform:scale(1.03);
+}
+
+/* Skills Section */
+
+#skills{
+    padding:90px 8%;
+}
+
+.section-title{
+    text-align:center;
+    font-size:40px;
+    margin-bottom:50px;
+}
+
+.skills-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+    gap:25px;
+}
+
+.skill-card{
+    background:#1e293b;
+    border-radius:18px;
+    padding:28px;
+    transition:.3s;
+    border:1px solid rgba(255,255,255,.08);
+}
+
+.skill-card:hover{
+    transform:translateY(-8px);
+    border-color:#38bdf8;
+}
+
+.skill-card h3{
+    color:#38bdf8;
+    margin-bottom:15px;
+}
+
+.skill-card p{
+    color:#cbd5e1;
+    line-height:1.7;
+}
+
+/* Footer */
+
+footer{
+    padding:70px 8%;
+    text-align:center;
+    background:#111827;
+}
+
+footer h2{
+    margin-bottom:20px;
+}
+
+.icons{
+    margin:25px 0;
+}
+
+.icons a{
+    color:white;
+    font-size:28px;
+    margin:0 15px;
+    transition:.3s;
+}
+
+.icons a:hover{
+    color:#38bdf8;
+}
+
+footer p{
+    color:#94a3b8;
+}
+
+
+
+@media(max-width:900px){
+
+.hero{
+    flex-direction:column-reverse;
+    text-align:center;
+}
+
+.hero-text p{
+    margin:auto;
+}
+
+.hero-image img{
+    width:250px;
+    height:250px;
+}
+
+.hero-text h1{
+    font-size:42px;
+}
+
+.hero-text h2{
+    font-size:28px;
+}
+
+.hero-text h3{
+    font-size:20px;
+}
+
+.buttons a{
+    display:block;
+    margin:12px auto;
+    width:220px;
+}
+
+nav{
+    flex-direction:column;
+    gap:12px;
+}
+
+nav ul li{
+    margin:0 12px;
+}
+
+.section-title{
+    font-size:32px;
+}
+
+}
